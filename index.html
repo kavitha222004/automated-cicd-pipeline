@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+      <header>
+        <nav>
+            <h2 class="logo">My Portfolio</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#about" id="nav-skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+      </header>
+      <section class="home" id="home">
+
+    <div class="home-content">
+
+       <span class="availability">
+    <span class="status-dot"></span>
+    Open to opportunities
+</span>
+
+        <h3>Hello, it's me</h3>
+
+        <h1>Kavitha V</h1>
+
+        <h2>Aspiring Software Engineer</h2>
+
+        <h4>Python| DevOps | Automation</h4>
+
+        <p>
+            Passionate about building efficient software,
+            automating workflows and transforming ideas
+            into real-world solutions — from code to
+            deployment.
+        </p>
+        <div class="home-buttons">
+
+    <a href="assets/Kavitha_v_Resume.pdf"
+       class="download-btn" download>
+        Download CV
+    </a>
+
+    <button class="hire-btn" id="hireBtn">
+        Hire Me
+    </button>
+    </div>
+    <div class="email-box" id="emailBox" hidden>
+
+    <p>Let's work together!</p>
+
+    <a href="mailto:kavithavenki2004@gmail.com">
+        kavithavenki2004@gmail.com
+    </a>
+
+</div>
+
+    <div class="social-links">
+
+    <a href="https://www.linkedin.com/in/YOUR-PROFILE-NAME/"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="LinkedIn">
+
+        <i class="fa-brands fa-linkedin-in"></i>
+
+    </a>
+
+    <a href="https://github.com/kavitha222004"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="GitHub">
+
+        <i class="fa-brands fa-github"></i>
+
+    </a>
+
+    <span>Let's connect</span>
+
+</div>
+
+
+</div>
+
+    </div>
+    <div class="home-image">
+    <img src="images/profile.jpeg" alt="Kavitha V">
+</div>
+
+
+</section>
+<section class="about" id="about">
+
+    <h2>About <span>Me</span></h2>
+
+    <p class="about-description">
+        I'm Kavitha V, an Information Science and
+        Engineering graduate passionate about Python
+        development, DevOps and automation. I enjoy
+        transforming ideas into practical solutions,
+        solving technical challenges and continuously
+        expanding my knowledge. I aspire to build
+        reliable software and contribute to meaningful
+        technological innovations.
+    </p>
+    <div class="tab-titles">
+
+    <button class="tab-link active-link"
+            data-tab="about-skills">
+        Skills
+
+    </button>
+
+    <button class="tab-link"
+            data-tab="about-experience">
+        Experience
+    </button>
+
+    <button class="tab-link"
+            data-tab="about-education">
+        Education
+    </button>
+
+</div>
+<div class="tab-content active-tab" id="about-skills">
+    <ul>
+        <li>
+            <span>Programming & Web Development</span><br>
+            Python, HTML, CSS, JavaScript
+        </li>
+
+        <li>
+            <span>Database</span><br>
+            SQL, MySQL
+        </li>
+
+        <li>
+            <span>DevOps & Containerization</span><br>
+            Docker
+        </li>
+
+        <li>
+            <span>Version Control</span><br>
+            Git, GitHub
+        </li>
+    </ul>
+</div>
+<div class="tab-content" id="about-experience">
+    <ul>
+        <li>
+            <span>EchoEats – Voice Assistant Food Ordering System</span><br>
+            Developed a voice-assisted food ordering web
+            application integrating AI-powered voice commands,
+            food selection, cart management, user authentication
+            and order processing.
+        </li>
+    </ul>
+</div>
+<div class="tab-content" id="about-education">
+    <ul>
+        <li>
+            <span>2022 – 2026</span><br>
+            Bachelor of Engineering –
+            Information Science and Engineering<br>
+            Sri Siddhartha Institute of Technology, Tumakuru<br>
+            CGPA: 8.77
+        </li>
+
+        <li>
+            <span>2020 – 2022</span><br>
+            Pre-University Education – PCMB<br>
+            Vidyanikethan Independent PU College, Tumakuru<br>
+            Percentage: 88.5%
+        </li>
+    </ul>
+</div>
+</section>
+<!-- Projects Section -->
+
+<section class="projects" id="projects">
+
+    <h2>My <span>Projects</span></h2>
+
+    <p class="projects-description">
+        Transforming ideas into practical solutions
+        through technology.
+    </p>
+<div class="projects-container">
+<div class="project-card">
+
+    <div class="project-icon">
+        <i class="fa-solid fa-cloud"></i>
+    </div>
+
+    <h3>Kubernetes-Based DevOps Project</h3>
+
+    <p>
+        Automated application deployment using
+        CI/CD pipelines, Kubernetes and integrated
+        security scanning with Trivy.
+    </p>
+<div class="project-tags">
+    <span>Kubernetes</span>
+    <span>Docker</span>
+    <span>CI/CD</span>
+    <span>Trivy</span>
+</div>
+<div class="project-links">
+
+    <a href="#" class="project-link">
+        <i class="fa-brands fa-github"></i>
+        View Code
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+    </a>
+
+</div>
+</div>
+<!-- Project 2 -->
+
+<div class="project-card">
+
+    <div class="project-icon">
+        <i class="fa-solid fa-microphone"></i>
+    </div>
+
+    <h3>EchoEats – Voice Assistant Food Ordering System</h3>
+
+    <p>
+        An AI-powered voice-assisted food ordering
+        application that enables food selection,
+        cart management, user authentication and
+        order processing through voice interaction.
+    </p>
+
+    <div class="project-tags">
+        <span>AI</span>
+        <span>Voice Assistant</span>
+        <span>Web Development</span>
+    </div>
+
+    <div class="project-links">
+        <a href="#" class="project-link">
+            <i class="fa-brands fa-github"></i>
+            View Code
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+    </div>
+
+</div>
+<!-- Project 3 -->
+
+<div class="project-card">
+
+    <div class="project-icon">
+        <i class="fa-solid fa-camera"></i>
+    </div>
+
+    <h3>Real-Time Object Detection System</h3>
+
+    <p>
+        A computer vision application that detects
+        and identifies objects through a live webcam
+        feed, displaying bounding boxes, object labels
+        and confidence scores.
+    </p>
+
+    <div class="project-tags">
+        <span>Python</span>
+        <span>OpenCV</span>
+        <span>SSD MobileNet V3</span>
+        <span>COCO Dataset</span>
+    </div>
+
+    <div class="project-links">
+        <a href="#" class="project-link">
+            <i class="fa-brands fa-github"></i>
+            View Code
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+    </div>
+
+</div>
+<!-- Project 4 -->
+
+<div class="project-card">
+
+    <div class="project-icon">
+        <i class="fa-solid fa-hotel"></i>
+    </div>
+
+    <h3>Resort Management System</h3>
+
+    <p>
+        A web-based management system designed to
+        simplify room reservations, track room
+        availability, manage customer records
+        and streamline administrative operations.
+    </p>
+
+    <div class="project-tags">
+        <span>Web Development</span>
+        <span>MySQL</span>
+        <span>Database Management</span>
+    </div>
+
+    <div class="project-links">
+        <a href="#" class="project-link">
+            <i class="fa-brands fa-github"></i>
+            View Code
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+    </div>
+
+</div>
+</div>
+</section>
+<!-- Certifications Section -->
+
+<section class="certifications" id="certifications">
+
+    <h2>My <span>Certifications</span></h2>
+
+    <p class="certifications-description">
+        A reflection of my continuous learning,
+        technical growth and accomplishments.
+    </p>
+<div class="certifications-container">
+
+    <!-- Certification emblems will be added here -->
+     <!-- Certification 1 -->
+
+<div class="certification-item">
+
+    <div class="certification-icon">
+        <i class="fa-solid fa-cloud"></i>
+    </div>
+
+    <h3>Cloud Computing</h3>
+
+    <h4>NPTEL</h4>
+
+    <p>Certification</p>
+    <a href="certificates/nptel-cloud-computing.pdf"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="certificate-link">
+
+    <i class="fa-solid fa-file-pdf"></i>
+    View Certificate
+    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+</a>
+
+</div>
+<!-- Certification 2 -->
+
+<div class="certification-item">
+
+    <div class="certification-icon">
+        <i class="fa-solid fa-award"></i>
+    </div>
+
+    <h3>Generative AI & LLMs</h3>
+
+    <h4>SSIT | 2025</h4>
+
+    <p>Value-Added Course</p>
+<a href="certificates/generative-ai.pdf"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="certificate-link">
+
+    <i class="fa-solid fa-file-pdf"></i>
+    View Certificate
+    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+</a>
+</div>
+<!-- Certification 3 -->
+
+<div class="certification-item">
+
+    <div class="certification-icon">
+        <i class="fa-solid fa-trophy"></i>
+    </div>
+
+    <h3>Web Development Competition</h3>
+
+    <h4>SSIT | 2023</h4>
+
+    <p>Secured 3rd Place</p>
+<a href="certificates/web-development.pdf"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="certificate-link">
+
+    <i class="fa-solid fa-file-pdf"></i>
+    View Certificate
+    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+</a>
+</div>
+<!-- Certification 4 -->
+
+<div class="certification-item">
+
+    <div class="certification-icon">
+        <i class="fa-solid fa-medal"></i>
+    </div>
+
+    <h3>Technodea 2026</h3>
+
+    <h4>National-Level Project Exhibition</h4>
+
+    <p>Participation</p>
+<a href="certificates/technodea.pdf"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="certificate-link">
+
+    <i class="fa-solid fa-file-pdf"></i>
+    View Certificate
+    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+</a>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+
+<section class="contact" id="contact">
+
+    <h2>Contact <span>Me</span></h2>
+
+    <div class="contact-intro">
+
+        <div class="contact-icon">
+            <i class="fa-solid fa-comments"></i>
+        </div>
+
+        <h3>Have something in mind?</h3>
+
+        <h4>Let's Connect.</h4>
+
+        <p>
+            I'm open to job opportunities, collaborations
+            and exciting projects. I'd love to hear from you!
+        </p>
+
+    </div>
+<form class="contact-form"
+      id="contact-form"
+      action="https://formspree.io/f/xqpbejyq"
+      method="POST">
+<div class="form-row">
+
+    <div class="form-group">
+
+        <label for="name">Your Name</label>
+
+        <input type="text"
+               id="name"
+               name="name"
+               placeholder="Enter your name"
+               required>
+
+    </div>
+
+    <div class="form-group">
+
+        <label for="email">Your Email</label>
+
+        <input type="email"
+               id="email"
+               name="email"
+               placeholder="Enter your email"
+               required>
+
+    </div>
+
+</div>
+<div class="form-group">
+
+    <label for="subject">Subject</label>
+
+    <input type="text"
+           id="subject"
+           name="subject"
+           placeholder="What would you like to discuss?"
+           required>
+
+</div>
+<div class="form-group">
+
+    <label for="message">Message</label>
+
+    <textarea id="message"
+              name="message"
+              rows="6"
+              placeholder="Write your message here..."
+              required></textarea>
+
+</div>
+<button type="submit" class="send-btn">
+
+    Send Message
+    <i class="fa-solid fa-paper-plane"></i>
+
+</button>
+<div class="success-message" id="success-message">
+
+    <i class="fa-regular fa-circle-check"></i>
+
+    <h3>Message sent successfully!</h3>
+
+    <p>
+        Thank you for reaching out.
+        I'll get back to you soon.
+    </p>
+
+</div>
+<p id="form-status" role="status"></p>
+</form>
+</section>
+<!-- Footer Section -->
+
+<footer class="footer">
+
+    <a href="#home" class="back-to-top"
+       aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+    <h2>Kavitha <span>V.</span></h2>
+
+    <p class="footer-tagline">
+        Turning ideas into solutions,
+        one line of code at a time.
+    </p>
+
+    <div class="footer-bottom">
+
+        <p>
+            &copy; 2026 Kavitha V. All Rights Reserved.
+        </p>
+
+        <p>
+            Designed &amp; Developed with
+            <i class="fa-solid fa-heart"></i>
+            by Kavitha V
+        </p>
+
+    </div>
+
+</footer>
+    <script src="script.js"></script>
+</body>
+</html>
