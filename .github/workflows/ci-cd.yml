@@ -1,0 +1,55 @@
+name: Automated CI/CD Pipeline
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-test-push:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout source code
+        uses: actions/checkout@v4
+
+      - name: Build Docker image
+        run: docker build -t portfolio-app:test .
+
+      - name: Run Docker container
+        run: |
+          docker run -d \
+            -p 127.0.0.1:8080:80 \
+            --name test-container \
+            portfolio-app:test
+
+      - name: Test application
+        run: |
+          curl --fail --retry 5 --retry-delay 2 --retry-connrefused http://localhost:8080/ -o page.html
+          cmp page.html index.html
+          curl --fail http://localhost:8080/style.css -o /dev/null
+          curl --fail http://localhost:8080/script.js -o /dev/null
+
+      - name: Login to Docker Hub
+        uses: docker/login-action@v3
+        with:
+          username: ${{ secrets.DOCKERHUB_USERNAME }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
+
+      - name: Tag Docker image
+        run: |
+          docker tag portfolio-app:test kavithav2004/portfolio-app:latest
+          docker tag portfolio-app:test kavithav2004/portfolio-app:${{ github.sha }}
+
+      - name: Push Docker image
+        run: |
+          docker push kavithav2004/portfolio-app:${{ github.sha }}
+          docker push kavithav2004/portfolio-app:latest
+
+      - name: Cleanup test container
+        if: always()
+        run: docker rm -f test-container || true
